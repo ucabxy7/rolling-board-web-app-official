@@ -10,7 +10,7 @@
     "format": "prettier --write .",
     "prepare": "husky",
     "type-check": "npx tsc --noEmit",
-    "pre-commit": "npx lint-staged --config lint-staged.config.js && npm run type-check"
+    "pre-commit": "npx lint-staged --config lint-staged.config.mjs && npm run type-check"
   },
   "dependencies": {
     "clsx": "^2.1.1",
